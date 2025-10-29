@@ -1,0 +1,100 @@
+{
+  "base": {
+    "background": "#F5F8FA",
+    "card": "#FFFFFF",
+    "accent": "#3EA2FF",
+    "secondary_accent": "#BEE9FF",
+    "primary_text": "#222838",
+    "secondary_text": "#6C7A89",
+    "shadow": "rgba(62, 162, 255, 0.08)",
+    "warn_error": "#FF8357",
+    "success": "#42D97E",
+    "info": "#FFEC8B"
+  },
+  "dynamic": {
+    "sunny": {
+      "background_gradient_from": "#87CEEB",
+      "background_gradient_to": "#FFD700",
+      "card_gradient_from": "#FFD36E",
+      "card_gradient_to": "#FFFAE3",
+      "accent": "#FCAE1E",
+      "text": "#222838",
+      "secondary_text": "#6C7A89",
+      "glassmorphic": "backdrop-blur-3xl bg-white/3 border border-white/30 rounded-3xl shadow-2xl p-6",
+      "layout": "expansive",
+      "effects": "sunny-rays",
+      "spacing": "loose",
+      "animation_speed": "1.2s"
+    },
+    "cloudy": {
+      "background_gradient_from": "#B0C4DE",
+      "background_gradient_to": "#778899",
+      "card_gradient_from": "#B4C5DD",
+      "card_gradient_to": "#DCE4EF",
+      "accent": "#3EA2FF",
+      "text": "#222838",
+      "secondary_text": "#6C7A89",
+      "glassmorphic": "backdrop-blur-3xl bg-white/2 border border-white/30 rounded-3xl shadow-xl p-6",
+      "layout": "balanced",
+      "effects": "subtle-clouds",
+      "spacing": "normal",
+      "animation_speed": "1s"
+    },
+    "rain": {
+      "background_gradient_from": "#4682B4",
+      "background_gradient_to": "#2F4F4F",
+      "card_gradient_from": "#4A6FA5",
+      "card_gradient_to": "#C8CDF1",
+      "accent": "#5373BA",
+      "text": "#F5F8FA",
+      "secondary_text": "#B0C4DE",
+      "glassmorphic": "backdrop-blur-3xl bg-black/5 border border-white/30 rounded-3xl shadow-2xl p-6",
+      "layout": "compact",
+      "effects": "rain-particles",
+      "spacing": "tight",
+      "animation_speed": "0.8s"
+    },
+    "snow": {
+      "background_gradient_from": "#F0F8FF",
+      "background_gradient_to": "#E6E6FA",
+      "card_gradient_from": "#F5F5F5",
+      "card_gradient_to": "#FFFFFF",
+      "accent": "#B0C4DE",
+      "text": "#222838",
+      "secondary_text": "#6C7A89",
+      "glassmorphic": "backdrop-blur-3xl bg-white/5 border border-white/30 rounded-3xl shadow-xl p-6",
+      "layout": "balanced",
+      "effects": "snow-flakes",
+      "spacing": "normal",
+      "animation_speed": "1.5s"
+    },
+    "night": {
+      "background_gradient_from": "#191970",
+      "background_gradient_to": "#000080",
+      "card_gradient_from": "#272C46",
+      "card_gradient_to": "#51567E",
+      "accent": "#F5F8FA",
+      "text": "#F5F8FA",
+      "secondary_text": "#B0C4DE",
+      "glassmorphic": "backdrop-blur-3xl bg-black/7 border border-white/30 rounded-3xl shadow-2xl p-6",
+      "layout": "compact",
+      "effects": "stars",
+      "spacing": "tight",
+      "animation_speed": "1.2s"
+    },
+    "sunrise_sunset": {
+      "background_gradient_from": "#FF6347",
+      "background_gradient_to": "#FFD700",
+      "card_gradient_from": "#FBBF67",
+      "card_gradient_to": "#FFD36E",
+      "accent": "#FCAE1E",
+      "text": "#222838",
+      "secondary_text": "#6C7A89",
+      "glassmorphic": "backdrop-blur-3xl bg-white/4 border border-white/30 rounded-3xl shadow-2xl p-6",
+      "layout": "expansive",
+      "effects": "sunset-glow",
+      "spacing": "loose",
+      "animation_speed": "1.4s"
+    }
+  }
+}
